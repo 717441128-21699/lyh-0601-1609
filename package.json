@@ -1,0 +1,19 @@
+{
+  "name": "meeting-minutes",
+  "version": "1.0.0",
+  "description": "团队会议纪要命令行工具 - 供项目经理在终端快速整理会后事项",
+  "main": "index.js",
+  "bin": {
+    "mm": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test/run.js"
+  },
+  "dependencies": {
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2",
+    "fs-extra": "^11.2.0",
+    "dayjs": "^1.11.10"
+  }
+}
